@@ -6,7 +6,7 @@ public class ScoreCalculator : MonoBehaviour
     [SerializeField] private BallMerger _ballMerger;
     [SerializeField] private TextMeshProUGUI _scoreText; 
 
-    private int[] _scoreTable = { 0, 1, 3, 6, 10, 15, 21, 28, 36, 45, 55 };
+    private int[] _scoreTable = { 0, 100, 300, 600, 1000, 1500, 2100, 2800, 3600, 4500, 5500 };
     private int _score = 0;
 
     private void Awake()
@@ -23,6 +23,6 @@ public class ScoreCalculator : MonoBehaviour
 
     private void UpdateScoreText()
     {
-        _scoreText.text = "Score: " + _score.ToString("00000");
+        _scoreText.text = "Score: " + _score.ToString("0000000");
     }
 }

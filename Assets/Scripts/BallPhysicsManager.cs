@@ -14,6 +14,7 @@ public class BallPhysicsManager : MonoBehaviour
     public void Initialize(int ballSize, bool isDropped)
     {
         BallSize = ballSize;
+        _rigidbody.mass = 0.1f;
 
         if (isDropped)
         {
